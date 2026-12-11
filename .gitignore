@@ -1,0 +1,6 @@
+.DS_Store
+MouseMap.app/
+probe/hidpp_probe
+signing/
+*.p12
+*.pem
